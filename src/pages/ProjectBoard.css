@@ -1,0 +1,119 @@
+/* ProjectBoard.css */
+
+.project-board-container {
+  max-width: 100%;
+  padding: 2rem;
+  background-color: #f4f6f8;
+  font-family: sans-serif;
+}
+
+.project-board-container h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.lists-container {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+}
+
+.list {
+  background-color: #fff;
+  border-radius: 8px;
+  min-width: 260px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+}
+
+.list h4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.list h4 button {
+  background-color: transparent;
+  border: none;
+  color: crimson;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.card-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.card-list li {
+  background-color: #e8f0fe;
+  border-radius: 6px;
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.card-list li:hover {
+  background-color: #d0e3ff;
+}
+
+.card-form input,
+.card-form textarea,
+.list-form input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.card-form button,
+.list-form button,
+.list button {
+  padding: 0.5rem 1rem;
+  margin-right: 0.5rem;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.card-form button:hover,
+.list-form button:hover,
+.list button:hover {
+  background-color: #388e3c;
+}
+
+.card-form button:last-child {
+  background-color: #aaa;
+}
+
+.card-form button:last-child:hover {
+  background-color: #888;
+}
+
+.new-list-section {
+  margin-top: 2rem;
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.new-list-section h3 {
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #444;
+}
